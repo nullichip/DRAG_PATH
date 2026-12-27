@@ -29,8 +29,9 @@ func _input(event):
 		frame_3d.rotate_x(event.relative.y * 0.01)
 		stretch_shrink = 3
 		
-	if event.is_action_pressed("ui_accept"): # Press Spacebar or Enter
-		add_fragment(true)
+	#Test to turn lilac
+#	if event.is_action_pressed("ui_accept"): # Press Spacebar or Enter
+#		add_fragment(true)
 
 func zoom_camera(amount: float):
 	camera.position.z = clamp(camera.position.z + amount, min_zoom, max_zoom)

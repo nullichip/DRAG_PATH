@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://c514ot3rmptwm"]
+
+[ext_resource type="Script" uid="uid://csvigrxp7oshl" path="res://scripts/dialogue_manager.gd" id="1_iove5"]
+[ext_resource type="FontFile" uid="uid://b7f4af4w3ffwe" path="res://assets/IndieFlower-Regular.ttf" id="1_k6lpl"]
+
+[sub_resource type="Animation" id="Animation_aal2s"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DialoguePanel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.62152386, 0.62152386, 0.6215238, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_smvbx"]
+resource_name = "fade_in_dialogue"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DialoguePanel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.62, 0.62, 0.62, 0), Color(0.62, 0.62, 0.62, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jslty"]
+resource_name = "fade_out_dialogue"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DialoguePanel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.62152386, 0.62152386, 0.6215238, 1), Color(0.62, 0.62, 0.62, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bfllj"]
+_data = {
+&"RESET": SubResource("Animation_aal2s"),
+&"fade_in_dialogue": SubResource("Animation_smvbx"),
+&"fade_out_dialogue": SubResource("Animation_jslty")
+}
+
+[node name="DialogueLayer" type="CanvasLayer" unique_id=584197919]
+script = ExtResource("1_iove5")
+
+[node name="LeftPortrait" type="TextureRect" parent="." unique_id=985578999]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RightPortrait" type="TextureRect" parent="." unique_id=298378542]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DialoguePanel" type="PanelContainer" parent="." unique_id=1455131831]
+modulate = Color(0.62152386, 0.62152386, 0.6215238, 1)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -140.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="DialoguePanel" unique_id=1156984912]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialoguePanel/MarginContainer" unique_id=326892375]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="DialoguePanel/MarginContainer/VBoxContainer" unique_id=1442030192]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_k6lpl")
+theme_override_font_sizes/font_size = 30
+
+[node name="TextLabel" type="RichTextLabel" parent="DialoguePanel/MarginContainer/VBoxContainer" unique_id=1677020183]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("1_k6lpl")
+theme_override_font_sizes/normal_font_size = 27
+text = "..."
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1166847489]
+libraries/ = SubResource("AnimationLibrary_bfllj")

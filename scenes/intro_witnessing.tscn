@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://baq26ksaexida"]
+
+[ext_resource type="Texture2D" uid="uid://qlouo6r8qupp" path="res://assets/witnessing1.png" id="1_k4jk7"]
+[ext_resource type="Script" uid="uid://q2vdxalf5jpl" path="res://scripts/intro_witnessing.gd" id="1_pxygr"]
+[ext_resource type="Script" uid="uid://btq1uqcw8xqr0" path="res://scripts/DialogueLine.gd" id="2_7usg2"]
+[ext_resource type="Texture2D" uid="uid://d0xarvprr8o55" path="res://assets/witnessing2.png" id="2_8pd6c"]
+[ext_resource type="Texture2D" uid="uid://bu5irbnhe0xnw" path="res://assets/witnessing3.png" id="3_pxygr"]
+[ext_resource type="Texture2D" uid="uid://ild2pqo8roal" path="res://assets/witnessing4.png" id="4_7usg2"]
+[ext_resource type="Texture2D" uid="uid://mcauqvdwlnmc" path="res://assets/witnessing5.png" id="5_fk7db"]
+
+[sub_resource type="Resource" id="Resource_hoyg6"]
+script = ExtResource("2_7usg2")
+text = "It was a chilly winter that year"
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_516v5"]
+script = ExtResource("2_7usg2")
+text = "No one would have guessed what would happen that night"
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hoyg6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_k4jk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8pd6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pxygr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7usg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fk7db")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Intro_Witnessing" type="Node2D" unique_id=1508625229]
+script = ExtResource("1_pxygr")
+opening_dialogue = Array[ExtResource("2_7usg2")]([SubResource("Resource_hoyg6"), SubResource("Resource_516v5")])
+
+[node name="Brothers" type="AnimatedSprite2D" parent="." unique_id=312720997]
+position = Vector2(576, 346)
+scale = Vector2(0.1343561, 0.1343561)
+sprite_frames = SubResource("SpriteFrames_hoyg6")
+autoplay = "default"
