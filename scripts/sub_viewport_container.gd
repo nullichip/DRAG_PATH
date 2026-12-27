@@ -28,6 +28,9 @@ func _input(event):
 		frame_3d.rotate_y(event.relative.x * 0.01)
 		frame_3d.rotate_x(event.relative.y * 0.01)
 		stretch_shrink = 3
+		
+	if event.is_action_pressed("ui_accept"): # Press Spacebar or Enter
+		add_fragment(true)
 
 func zoom_camera(amount: float):
 	camera.position.z = clamp(camera.position.z + amount, min_zoom, max_zoom)
@@ -35,15 +38,16 @@ func zoom_camera(amount: float):
 @onready var crystal_mesh: MeshInstance3D = $SubViewport/FramePane3D/Cube
 
 # Cold, murky ice colors (Start / Bad track)
-var ice_core = Color("#182f40")
-var ice_edge = Color("#808bc3")
+var ice_core = Color("#1c2838")
+var ice_edge = Color("#8fb3d9")
 
 # Comforting smoky lilac colors (Good track)
 var lilac_core = Color("#2e2638")
 var lilac_edge = Color("#c0b3d9")
 
 var positive_fragments: int = 0
-var total_needed: float = 7.0 # 7 out of 13 positive fragments = full lilac
+var total_placed: int = 0
+var total_needed: float = 6.0 # 6 out of 9 positive fragments = full lilac
 
 func _ready():
 	# Start the frame as cold blue ice
@@ -51,16 +55,17 @@ func _ready():
 
 # Call this function whenever the player places a fragment!
 func add_fragment(is_positive: bool):
-	if is_positive:
+	if total_placed >= 8:
+		return
+	total_placed += 1
+
+	if is_positive and positive_fragments < int(total_needed):
+		var old_progress = positive_fragments / total_needed
 		positive_fragments += 1
-	
-	# Calculate progress from 0.0 to 1.0
-	var target_progress = clamp(positive_fragments / total_needed, 0.0, 1.0)
-	
-	# Smoothly "thaw" the crystal over 1 second
-	var tween = create_tween()
-	var current_progress = clamp((positive_fragments - (1 if is_positive else 0)) / total_needed, 0.0, 1.0)
-	tween.tween_method(apply_crystal_color, current_progress, target_progress, 1.0)
+		var new_progress = positive_fragments / total_needed
+		
+		var tween = create_tween()
+		tween.tween_method(apply_crystal_color, old_progress, new_progress, 1.0)
 
 func apply_crystal_color(progress: float):
 	var mat = crystal_mesh.material_override as ShaderMaterial
