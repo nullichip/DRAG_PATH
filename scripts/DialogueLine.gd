@@ -5,3 +5,4 @@ extends Resource
 @export_multiline var text: String = ""
 @export var portrait: Texture2D
 @export_enum("Left", "Right", "None") var side: String = "Left"
+@export var is_centered: bool = false

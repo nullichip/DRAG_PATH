@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://btbbsjwqcyg51"]
+
+[ext_resource type="Script" uid="uid://bkj0sah8ybimf" path="res://scripts/sick_sister.gd" id="1_0nwc3"]
+[ext_resource type="Texture2D" uid="uid://ciwmslacg0myd" path="res://assets/first sister sighting.png" id="2_qwao7"]
+[ext_resource type="Script" uid="uid://btq1uqcw8xqr0" path="res://scripts/DialogueLine.gd" id="2_yjyqq"]
+
+[sub_resource type="Resource" id="Resource_pxygr"]
+script = ExtResource("2_yjyqq")
+text = "She didn't even look up when the hallway light pierced the room."
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_fk7db"]
+script = ExtResource("2_yjyqq")
+text = "Nothing moved except for the dark stain from the corner of her mouth...soaking the white sheets of the bed..."
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_8e4di"]
+script = ExtResource("2_yjyqq")
+text = "No one had suspected it would happen that night..."
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_qwao7"]
+script = ExtResource("2_yjyqq")
+text = "That was the last day we saw her..."
+is_centered = true
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_yjyqq"]
+script = ExtResource("2_yjyqq")
+text = "  "
+is_centered = true
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_4ggpa"]
+script = ExtResource("2_yjyqq")
+text = "[Six Months Later]"
+is_centered = true
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[node name="sick sister" type="Node2D" unique_id=1985980225]
+script = ExtResource("1_0nwc3")
+opening_dialogue = Array[ExtResource("2_yjyqq")]([SubResource("Resource_pxygr"), SubResource("Resource_fk7db"), SubResource("Resource_8e4di")])
+blackout_dialogue = Array[ExtResource("2_yjyqq")]([SubResource("Resource_qwao7"), SubResource("Resource_yjyqq"), SubResource("Resource_4ggpa")])
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=340874497]
+offset_left = -10.0
+offset_top = -15.0
+offset_right = 1158.1149
+offset_bottom = 758.0
+texture = ExtResource("2_qwao7")
+expand_mode = 1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1027926706]
+position = Vector2(576, 324)

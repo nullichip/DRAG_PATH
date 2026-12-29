@@ -22,7 +22,6 @@ TransitionScreen="*uid://bb8ad30gyyoxi"
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [physics]
 

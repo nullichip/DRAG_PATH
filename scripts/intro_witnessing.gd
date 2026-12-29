@@ -8,4 +8,4 @@ func _ready() -> void:
 	DialogueManager.start_dialogue(opening_dialogue)
 	await DialogueManager.dialogue_finished
 	
-	print("Cutscene over! Player can move now.")
+	await TransitionScreen.transition_to_scene("res://scenes/sick_sister.tscn")

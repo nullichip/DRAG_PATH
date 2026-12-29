@@ -8,32 +8,47 @@
 [ext_resource type="Texture2D" uid="uid://ild2pqo8roal" path="res://assets/witnessing4.png" id="4_7usg2"]
 [ext_resource type="Texture2D" uid="uid://mcauqvdwlnmc" path="res://assets/witnessing5.png" id="5_fk7db"]
 
-[sub_resource type="Resource" id="Resource_hoyg6"]
+[sub_resource type="Resource" id="Resource_12c8c"]
 script = ExtResource("2_7usg2")
-text = "It was a chilly winter that year"
+text = "It was a freezing winter that year."
 metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
 
-[sub_resource type="Resource" id="Resource_516v5"]
+[sub_resource type="Resource" id="Resource_jweab"]
 script = ExtResource("2_7usg2")
-text = "No one would have guessed what would happen that night"
+text = "I hadn't even taken my scarf off---"
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_pxygr"]
+script = ExtResource("2_7usg2")
+text = "I'd only arrived home five minutes earlier..."
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_jrk67"]
+script = ExtResource("2_7usg2")
+text = "Hotaru was already crying outside the door."
+metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
+
+[sub_resource type="Resource" id="Resource_qj1lb"]
+script = ExtResource("2_7usg2")
+text = "I just stood there. Frozen."
 metadata/_custom_type_script = "uid://btq1uqcw8xqr0"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hoyg6"]
 animations = [{
 "frames": [{
-"duration": 1.0,
+"duration": 2.0,
 "texture": ExtResource("1_k4jk7")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": ExtResource("2_8pd6c")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": ExtResource("3_pxygr")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": ExtResource("4_7usg2")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": ExtResource("5_fk7db")
 }],
 "loop": 1,
@@ -43,7 +58,7 @@ animations = [{
 
 [node name="Intro_Witnessing" type="Node2D" unique_id=1508625229]
 script = ExtResource("1_pxygr")
-opening_dialogue = Array[ExtResource("2_7usg2")]([SubResource("Resource_hoyg6"), SubResource("Resource_516v5")])
+opening_dialogue = Array[ExtResource("2_7usg2")]([SubResource("Resource_12c8c"), SubResource("Resource_jweab"), SubResource("Resource_pxygr"), SubResource("Resource_jrk67"), SubResource("Resource_qj1lb")])
 
 [node name="Brothers" type="AnimatedSprite2D" parent="." unique_id=312720997]
 position = Vector2(576, 346)

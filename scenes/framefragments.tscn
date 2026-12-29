@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://c1fa4jnk0jn04"]
 
-[ext_resource type="Shader" uid="uid://cpn6mxqps3b4q" path="res://scenes/framefragmentsretro.gdshader" id="1_577vd"]
+[ext_resource type="Shader" uid="uid://cpn6mxqps3b4q" path="res://shaders/framefragmentsretro.gdshader" id="1_577vd"]
 [ext_resource type="Script" uid="uid://boxrkur2ukmly" path="res://scripts/sub_viewport_container.gd" id="1_m7pti"]
-[ext_resource type="Shader" uid="uid://dxncrccbhgtbp" path="res://scenes/framefragments.gdshader" id="2_gg1cr"]
-[ext_resource type="Shader" uid="uid://ca43s54hct5v8" path="res://scenes/framefragmentsnewpass.gdshader" id="2_or7by"]
+[ext_resource type="Shader" uid="uid://dxncrccbhgtbp" path="res://shaders/framefragments.gdshader" id="2_gg1cr"]
+[ext_resource type="Shader" uid="uid://ca43s54hct5v8" path="res://shaders/framefragmentsnewpass.gdshader" id="2_or7by"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_577vd"]
 shader = ExtResource("1_577vd")
