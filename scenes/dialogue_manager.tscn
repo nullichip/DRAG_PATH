@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c514ot3rmptwm"]
 
 [ext_resource type="Script" uid="uid://csvigrxp7oshl" path="res://scripts/dialogue_manager.gd" id="1_iove5"]
-[ext_resource type="FontFile" uid="uid://b0e2fqgspmrkk" path="res://assets/Dokdo-Regular.ttf" id="2_smvbx"]
-[ext_resource type="FontFile" uid="uid://c5qygid5dum4t" path="res://assets/SpecialElite-Regular.ttf" id="3_61474"]
+[ext_resource type="FontFile" uid="uid://b0e2fqgspmrkk" path="res://assets/fonts/Dokdo-Regular.ttf" id="2_smvbx"]
+[ext_resource type="FontFile" uid="uid://c5qygid5dum4t" path="res://assets/fonts/SpecialElite-Regular.ttf" id="3_61474"]
 
 [sub_resource type="Animation" id="Animation_aal2s"]
 length = 0.001

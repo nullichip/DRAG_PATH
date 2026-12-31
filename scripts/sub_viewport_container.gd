@@ -30,8 +30,9 @@ func _input(event):
 		stretch_shrink = 3
 		
 	#Test to turn lilac
-#	if event.is_action_pressed("ui_accept"): # Press Spacebar or Enter
-#		add_fragment(true)
+#	if event is InputEventMouseButton: 
+#		if event.button_index == MOUSE_BUTTON_LEFT:
+#			add_fragment(true)
 
 func zoom_camera(amount: float):
 	camera.position.z = clamp(camera.position.z + amount, min_zoom, max_zoom)

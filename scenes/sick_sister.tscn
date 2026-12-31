@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://btbbsjwqcyg51"]
 
 [ext_resource type="Script" uid="uid://bkj0sah8ybimf" path="res://scripts/sick_sister.gd" id="1_0nwc3"]
-[ext_resource type="Texture2D" uid="uid://ciwmslacg0myd" path="res://assets/first sister sighting.png" id="2_qwao7"]
+[ext_resource type="Texture2D" uid="uid://ciwmslacg0myd" path="res://assets/scene1/first sister sighting.png" id="2_qwao7"]
 [ext_resource type="Script" uid="uid://btq1uqcw8xqr0" path="res://scripts/DialogueLine.gd" id="2_yjyqq"]
 
 [sub_resource type="Resource" id="Resource_pxygr"]

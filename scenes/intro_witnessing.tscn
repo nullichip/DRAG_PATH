@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://baq26ksaexida"]
 
-[ext_resource type="Texture2D" uid="uid://qlouo6r8qupp" path="res://assets/witnessing1.png" id="1_k4jk7"]
+[ext_resource type="Texture2D" uid="uid://qlouo6r8qupp" path="res://assets/scene1/scene_brothers/witnessing1.png" id="1_k4jk7"]
 [ext_resource type="Script" uid="uid://q2vdxalf5jpl" path="res://scripts/intro_witnessing.gd" id="1_pxygr"]
 [ext_resource type="Script" uid="uid://btq1uqcw8xqr0" path="res://scripts/DialogueLine.gd" id="2_7usg2"]
-[ext_resource type="Texture2D" uid="uid://d0xarvprr8o55" path="res://assets/witnessing2.png" id="2_8pd6c"]
-[ext_resource type="Texture2D" uid="uid://bu5irbnhe0xnw" path="res://assets/witnessing3.png" id="3_pxygr"]
-[ext_resource type="Texture2D" uid="uid://ild2pqo8roal" path="res://assets/witnessing4.png" id="4_7usg2"]
-[ext_resource type="Texture2D" uid="uid://mcauqvdwlnmc" path="res://assets/witnessing5.png" id="5_fk7db"]
+[ext_resource type="Texture2D" uid="uid://d0xarvprr8o55" path="res://assets/scene1/scene_brothers/witnessing2.png" id="2_8pd6c"]
+[ext_resource type="Texture2D" uid="uid://bu5irbnhe0xnw" path="res://assets/scene1/scene_brothers/witnessing3.png" id="3_pxygr"]
+[ext_resource type="Texture2D" uid="uid://ild2pqo8roal" path="res://assets/scene1/scene_brothers/witnessing4.png" id="4_7usg2"]
+[ext_resource type="Texture2D" uid="uid://mcauqvdwlnmc" path="res://assets/scene1/scene_brothers/witnessing5.png" id="5_fk7db"]
 
 [sub_resource type="Resource" id="Resource_12c8c"]
 script = ExtResource("2_7usg2")
